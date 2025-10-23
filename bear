@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Gấu tỏ tình</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      background-color: #fff8f0;
+      padding-top: 50px;
+    }
+    #bearImage {
+      display: none;
+      margin-top: 20px;
+      max-width: 400px;
+      border-radius: 10px;
+    }
+    a {
+      font-size: 20px;
+      color: #0077cc;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <a onclick="showBear()">Nhấn vào đây để hiển thị</a>
+  <br>
+  <img id="bearImage" src="https://copilot.microsoft.com/th/id/BCO.bcb78fa1-f17a-4890-a6cb-aac50ed97885.png" alt="Gấu cầm hoa nói Anh yêu em">
+
+  <script>
+    function showBear() {
+      document.getElementById('bearImage').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
